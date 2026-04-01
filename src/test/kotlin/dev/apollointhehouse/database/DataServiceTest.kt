@@ -1,39 +1,17 @@
 package dev.apollointhehouse.database
 
 import kotlinx.coroutines.runBlocking
-import org.jetbrains.exposed.sql.Database
 import kotlin.test.*
 
 class DataServiceTest {
-//    private lateinit var database: Database
     private lateinit var dataService: DataService
 
     @BeforeTest
     fun setup() {
-//        database = Database.connect("jdbc:h2:mem:test;DB_CLOSE_DELAY=-1;", "org.h2.Driver")
-//        dataService = MockDataService()
-//
-//        // Ensure tables are created
-//        transaction(database) {
-//            SchemaUtils.create(UserTable, RatingStatsTable, CommentsTable)
-//
-//            // Seed some data for tests
-//            UserTable.insert {
-//                it[userId] = 0
-//                it[ratings] = 0
-//            }
-//            UserTable.insert {
-//                it[userId] = 1
-//                it[ratings] = 4
-//            }
-//        }
     }
 
     @AfterTest
     fun cleanup() {
-//        transaction(database) {
-//            SchemaUtils.drop(UserTable, RatingStatsTable, CommentsTable)
-//        }
     }
 
     @Test

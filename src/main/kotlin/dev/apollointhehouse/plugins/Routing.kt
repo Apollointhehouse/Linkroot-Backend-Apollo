@@ -12,7 +12,7 @@ import io.ktor.server.routing.*
 fun Application.configureRouting(dataService: DataService) {
     routing {
         get("/") {
-            call.respondText("Hello World!")
+            call.respond("Testing")
         }
 
         get("/api/user/{id}/ads") {
